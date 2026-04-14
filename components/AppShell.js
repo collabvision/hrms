@@ -22,9 +22,9 @@ export default function AppShell({ title, children, allowedRoles }) {
     }
   }, [allowedRoles, isHydrated, router, user]);
 
-  if (!isHydrated) {
-    return <div className="p-10 text-slate-500">Loading HRMS workspace...</div>;
-  }
+  // if (!isHydrated) {
+  //   return <div className="p-10 text-slate-500">Loading HRMS workspace...</div>;
+  // }
 
   if (!user) {
     return null;
