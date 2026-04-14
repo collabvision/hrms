@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "date": "2026-04-14",
+    "name": "Dr. Ambedkar Jayanti",
+    "type": "National"
+  },
+  {
+    "id": 2,
+    "date": "2026-04-18",
+    "name": "Good Friday",
+    "type": "Optional"
+  },
+  {
+    "id": 3,
+    "date": "2026-05-01",
+    "name": "Labour Day",
+    "type": "National"
+  },
+  {
+    "id": 4,
+    "date": "2026-08-15",
+    "name": "Independence Day",
+    "type": "National"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "month": "April 2026",
+    "basic": 42000,
+    "hra": 14000,
+    "allowances": 8000,
+    "deductions": 3500
+  },
+  {
+    "id": 2,
+    "userId": 3,
+    "month": "April 2026",
+    "basic": 38000,
+    "hra": 12000,
+    "allowances": 7000,
+    "deductions": 2900
+  },
+  {
+    "id": 3,
+    "userId": 4,
+    "month": "April 2026",
+    "basic": 44000,
+    "hra": 15000,
+    "allowances": 9000,
+    "deductions": 4100
+  }
+]

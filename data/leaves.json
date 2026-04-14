@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "type": "CL",
+    "fromDate": "2026-04-05",
+    "toDate": "2026-04-05",
+    "reason": "Family function",
+    "status": "Approved"
+  },
+  {
+    "id": 2,
+    "userId": 3,
+    "type": "SL",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-11",
+    "reason": "Medical rest",
+    "status": "Pending"
+  },
+  {
+    "id": 3,
+    "userId": 4,
+    "type": "PL",
+    "fromDate": "2026-04-18",
+    "toDate": "2026-04-20",
+    "reason": "Vacation",
+    "status": "Pending"
+  },
+  {
+    "id": 4,
+    "userId": 2,
+    "type": "SL",
+    "fromDate": "2026-03-22",
+    "toDate": "2026-03-22",
+    "reason": "Fever",
+    "status": "Approved"
+  }
+]

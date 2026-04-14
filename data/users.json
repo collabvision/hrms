@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "email": "admin@hrms.com",
+    "password": "Admin@123",
+    "role": "Admin",
+    "department": "Management",
+    "salary": 120000,
+    "leaveBalance": {
+      "CL": 8,
+      "SL": 12,
+      "PL": 15
+    }
+  },
+  {
+    "id": 2,
+    "name": "Priya Mehta",
+    "email": "priya@hrms.com",
+    "password": "Employee@123",
+    "role": "Employee",
+    "department": "Engineering",
+    "salary": 68000,
+    "leaveBalance": {
+      "CL": 5,
+      "SL": 8,
+      "PL": 10
+    }
+  },
+  {
+    "id": 3,
+    "name": "Rahul Verma",
+    "email": "rahul@hrms.com",
+    "password": "Employee@123",
+    "role": "Employee",
+    "department": "Operations",
+    "salary": 62000,
+    "leaveBalance": {
+      "CL": 6,
+      "SL": 10,
+      "PL": 9
+    }
+  },
+  {
+    "id": 4,
+    "name": "Sneha Iyer",
+    "email": "sneha@hrms.com",
+    "password": "Employee@123",
+    "role": "Employee",
+    "department": "Human Resources",
+    "salary": 71000,
+    "leaveBalance": {
+      "CL": 7,
+      "SL": 9,
+      "PL": 11
+    }
+  }
+]
